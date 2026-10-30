@@ -36,14 +36,6 @@
                 </span>
                 @endif
 
-                @if (env('LINK_REDDIT'))
-                <span>
-                    <a href="{{ env('LINK_REDDIT') }}" target="_blank">
-                        <i class="fab fa-reddit fa-2x"></i>
-                    </a>
-                </span>
-                @endif
-
                 @if (env('LINK_YOUTUBE'))
                 <span>
                     <a href="{{ env('LINK_YOUTUBE') }}" target="_blank">
