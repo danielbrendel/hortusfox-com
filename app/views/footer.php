@@ -28,14 +28,6 @@
                 </span>
                 @endif
 
-                @if (env('LINK_DISCORD'))
-                <span>
-                    <a href="{{ env('LINK_DISCORD') }}" target="_blank">
-                        <i class="fab fa-discord fa-2x"></i>
-                    </a>
-                </span>
-                @endif
-
                 @if (env('LINK_YOUTUBE'))
                 <span>
                     <a href="{{ env('LINK_YOUTUBE') }}" target="_blank">

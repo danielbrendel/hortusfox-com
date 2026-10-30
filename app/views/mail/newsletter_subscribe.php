@@ -144,13 +144,6 @@
                     &nbsp;|&nbsp;
 				@endif
 
-				@if (env('LINK_DISCORD'))
-					<a href="{{ env('LINK_DISCORD') }}" target="_blank">
-						Discord
-					</a>
-                    &nbsp;|&nbsp;
-				@endif
-
 				@if (env('LINK_REDDIT'))
 					<a href="{{ env('LINK_REDDIT') }}" target="_blank">
 						Reddit
