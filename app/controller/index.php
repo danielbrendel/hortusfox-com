@@ -40,7 +40,6 @@ class IndexController extends BaseController {
 	 */
 	public function index($request)
 	{
-		//Generate and return a view by using the helper
 		return parent::view(['content', 'index'], [
 			'show_header' => true,
 			'downloads' => DownloadsModel::getDownloads(),
@@ -62,7 +61,6 @@ class IndexController extends BaseController {
 	 */
 	public function screenshots($request)
 	{
-		//Generate and return a view by using the helper
 		return parent::view(['content', 'screenshots'], [
 			'_meta_title' => 'Screenshots',
 			'_meta_description' => 'Get a visual impression of the app',
@@ -102,7 +100,6 @@ class IndexController extends BaseController {
 		$categories = TutorialsModel::getCategories();
 		$videos = TutorialsModel::getAll();
 		
-		//Generate and return a view by using the helper
 		return parent::view(['content', 'videos'], [
 			'_meta_title' => 'Videos',
 			'_meta_description' => 'Watch videos on HortusFox',
@@ -120,7 +117,6 @@ class IndexController extends BaseController {
 	 */
 	public function faq($request)
 	{
-		//Generate and return a view by using the helper
 		return parent::view(['content', 'faq'], [
 			'faqs' => FaqModel::getEntries(),
 			'_meta_title' => 'Frequently Asked Questions',
@@ -161,7 +157,6 @@ class IndexController extends BaseController {
 			];
 		}
 
-		//Generate and return a view by using the helper
 		return parent::view(['content', 'demo'], [
 			'_meta_title' => 'Live Demo',
 			'_meta_description' => 'Try the app before installing',
