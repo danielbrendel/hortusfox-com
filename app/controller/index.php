@@ -235,11 +235,14 @@ class IndexController extends BaseController {
 	 * Handles URL: /partnership
 	 * 
 	 * @param Asatru\Controller\ControllerArg $request
-	 * @return Asatru\View\ViewHandler
+	 * @return Asatru\View\ViewHandler|Asatru\View\RedirectHandler
 	 */
 	public function partnership($request)
 	{
-		//Generate and return a view by using the helper
+		if (!env('APP_ENABLEPARTNERSHIP')) {
+			return redirect('/');
+		}
+
 		return parent::view(['content', 'partnership'], [
 			'show_header' => false
 		]);
