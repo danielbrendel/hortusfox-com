@@ -71,7 +71,7 @@
                 GitHub
             </a>
 
-            @if ((env('HELPREALM_RESTAPI_ENABLE')) || (env('DISCORD_SUPPORT_ENABLE')) || (env('FORUM_ENABLE')))
+            @if ((env('HELPREALM_RESTAPI_ENABLE')) || (env('DISCORD_SUPPORT_ENABLE')) || (env('FORUM_ENABLE')) || (env('EXTERNAL_SUPPORT')))
             <a class="navbar-item navbar-item-padding" href="{{ url('/support') }}">
                 @if (env('FORUM_ENABLE'))
                     <i class="fas fa-comments"></i>&nbsp;Forum
