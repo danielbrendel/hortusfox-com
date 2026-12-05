@@ -77,12 +77,16 @@
 
             <div class="page-footer-resources">
                 <div>
-                    <a href="{{ url('/support') }}">Support</a>
+                    @if ((env('HELPREALM_RESTAPI_ENABLE')) || (env('DISCORD_SUPPORT_ENABLE')) || (env('FORUM_ENABLE')) || (env('EXTERNAL_SUPPORT')))
+                    <a href="{{ url('/support') }}">{{ ((env('FORUM_ENABLE')) ? 'Forum' : 'Support') }}</a>
+                    @endif
                 </div>
 
+                @if (env('APP_ENABLEPARTNERSHIP'))
                 <div>
                     <a href="{{ url('/partnership') }}">Partnership</a>
                 </div>
+                @endif
             </div>
         </div>
 
